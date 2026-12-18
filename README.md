@@ -16,3 +16,17 @@ This repository contains my daily Java programs.
 
 ## Purpose
 I am practicing Java programming to improve my coding skills and prepare for software development placements.
+## How to Run
+
+1. Download or clone this repository.
+2. Open the Java file in VS Code.
+3. Compile the program:
+
+   javac Main.java
+
+4. Run the program:
+
+   java Main
+
+## Author
+Muskan Kumari
